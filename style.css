@@ -1,0 +1,158 @@
+/* General */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d0d0d;
+  color: #eee;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #000;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: #00ff88;
+}
+
+.menu-btn {
+  font-size: 22px;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+nav {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background: #111;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 8px 0;
+}
+
+nav a:hover {
+  color: #00ff88;
+}
+
+/* Sections */
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #00ff88;
+  margin-bottom: 15px;
+}
+
+/* Hero Section */
+.hero {
+  background: #111;
+  padding: 80px 20px;
+}
+
+.hero .highlight {
+  color: #00ff88;
+}
+
+.btn-group {
+  margin-top: 20px;
+}
+
+.btn, .btn-outline {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.btn {
+  background: #00ff88;
+  color: #000;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #00ff88;
+  color: #00ff88;
+}
+
+/* Profile Image */
+.profile-img {
+  width: 120px;
+  border-radius: 50%;
+  margin-top: 15px;
+}
+
+/* Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.skills-grid span {
+  background: #222;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Services */
+.service-box {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  max-width: 400px;
+  margin: auto;
+}
+
+.service-box img {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+/* Contact Form */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+form label {
+  margin-top: 10px;
+}
+
+form input, form textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 6px;
+}
+
+form textarea {
+  resize: none;
+  height: 100px;
+}
+
+}
